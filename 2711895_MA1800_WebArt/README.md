@@ -1,5 +1,5 @@
 My github link:
-
+https://github.com/LucasRD06/2711895_MA1800_WebArt 
 
 About the project:
 The website 'lost in the browser' is a website about getting lost whilst exploring the internet. The main idea is that what starts as a curiosity can slowly turn into a very confusing experience for the user.
