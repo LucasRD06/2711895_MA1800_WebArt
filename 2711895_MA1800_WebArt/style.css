@@ -1,0 +1,205 @@
+body {
+    background: #080b0d;
+    color: #c5c9c9;
+    font-family: Arial, sans-serif;
+    font-size: 1.2rem;
+}
+
+#content {
+    width: 80%;
+    min-width: 500px;
+    margin: 150px auto;
+    text-align: center;
+}
+
+h1 {
+    color: #ffffff;
+    font-size: 3rem;
+    margin: 40px;
+}
+
+hr {
+    margin: 35px;
+}
+
+.small-text {
+    color: #647477;
+    font-size: 0.8rem;
+}
+
+a {
+    color: #a4d5d0;
+}
+
+a:hover {
+    color: #ffffff;
+}
+
+
+/* index page */
+
+.intro {
+    font-size: 1.6rem;
+    color: #ffffff;
+    margin: 50px;
+}
+
+.question {
+    color: #89999c;
+    margin: 60px;
+}
+
+#navigation {
+    margin: 70px;
+}
+
+
+/* Forgotten page */
+
+.forgotten {
+    background: #171717;
+    color: #a6a6a6;
+}
+
+.forgotten #content {
+    color: #a6a6a6;
+}
+
+.forgotten h1 {
+    color: #d6d6d6;
+}
+
+.forgotten h2 {
+    color: #b8b8b8;
+}
+
+.forgotten a {
+    color: #a5a5a5;
+}
+
+.forgotten a:hover {
+    color: #ffffff;
+}
+
+/* Glitch */
+
+.glitch {
+    background: #090000;
+    color: #d64a4a;
+}
+
+.glitch #content {
+    width: 70%;
+    margin: 120px auto;
+    text-align: left;
+}
+
+.glitch h1 {
+    color: #ff3333;
+}
+
+.glitch h2 {
+    color: #b00000;
+}
+
+.glitch a {
+    color: #ff7777;
+}
+
+.glitch a:hover {
+    color: #ffffff;
+}
+
+
+/* Ending page */
+
+.ending {
+    background: #000000;
+    color: #555555;
+}
+
+.ending #content {
+    width: 60%;
+    margin: 180px auto;
+    text-align: center;
+}
+
+.ending h1 {
+    color: #888888;
+    font-size: 2rem;
+}
+
+.ending p {
+    margin: 35px;
+}
+
+.ending a {
+    color: #777777;
+}
+
+.ending a:hover {
+    color: #ffffff;
+}
+
+/* Adding images*/
+/*homepage*/
+.home img {
+    width: 500px;
+    margin: 50px auto;
+    display: block;
+}
+
+/* Forgotten photos */
+
+.forgotten img {
+    display: block;
+    margin: 40px auto;
+}
+
+.forgotten .archive-one {
+    width: 300px;
+}
+
+.forgotten .archive-two {
+    width: 450px;
+}
+
+.forgotten .archive-three {
+    width: 350px;
+}
+
+.forgotten .archive-four {
+    width: 400px;
+}
+
+/* Images for the glitch */
+
+.glitch img {
+    display: block;
+    margin: 40px auto;
+}
+
+.glitch .glitch-one {
+    width: 350px;
+}
+
+.glitch .glitch-two {
+    width: 450px;
+}
+
+.glitch .glitch-three {
+    width: 300px;
+}
+
+/* end page*/
+.ending img {
+    width: 300px;
+    display: block;
+    margin: 60px auto;
+}
+
+
+
+
+
+
